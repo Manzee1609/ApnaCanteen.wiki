@@ -4,6 +4,8 @@
 
 ![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/soln.png)
 
+# Features
+
 ![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss1.png)
 
 ![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss2.png)
