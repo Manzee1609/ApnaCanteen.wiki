@@ -1,34 +1,24 @@
 # Apna Canteen
-Apna Canteen is a Canteen Management Application for University Canteens and a **Hackathon Winner** project. 
-We have two Applications, User App and Admin App.
 
-# Features Of User App
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/Problem.png)
 
-* Create an account/Login
-* View all available Food Items
-* Add food to Cart
-* Order Food (Unique order Id Generated)
-* View Order Status
-* Pay Online
-* Provide with feedback
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/soln.png)
 
-# Features Of Admin App
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss1.png)
 
-* Add Product with Images
-* View Products
-* Edit Products
-* Delete Products
-* Change availability
-* Add/View Categories
-* View Orders
-* Modify Orders
-* Modify payment (pending/done)
-* Modify order status (Waiting/Reject/Confirm)
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss2.png)
 
-# Future Scope
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss3.png)
 
-* Search Products
-* Generation Of Daily, Weekly, Monthly, Yearly Sales Report
-* Integration with payment Gateway
-* UI Improvement (Display Category wise products)
-* UI Improvement to view orders for Admin
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss5.png)
+
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss6.png)
+
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss7.png)
+
+![](https://github.com/Manzee1609/ApnaCanteen/blob/master/Images/ss8.png)
+
+# Demo Video
+[![Watch the video](https://github.com/deeppatel23/DSCWOW-CANTEEN_MANAGEMENT/blob/main/Screenshot%202020-12-25%20at%2012.20.53%20PM.png)](https://youtu.be/I7wPQPE1WHw)  
+
+# Made by team **MSD07**
